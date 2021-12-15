@@ -12,11 +12,14 @@
 | `birthday` | date  | not null  |
 
 
+# `Stocks`
+
 ***
 
-
-|   |   |   |
+| column name  | data type  | details  |
 |---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| `stock_id`  | integer  | not null, indexed, foreign_key  |
+| `stock_name`  | string  | not null, unique |
+| `ticker_name`  | string  | not null, unique |
+| `author_id`  | integer  | not null, indexed, foreign_key  |
+
