@@ -21,10 +21,11 @@
 
 | column name  | data type  | details  |
 |---|---|---|
-| `follower_id`  | integer  | not null, indexed, foreign_key  |
+| `id`  | integer  | not null, primary key  |
+| `author_id`  | integer  | not null, indexed, foreign key  |
+| `follower_id`  | integer  | not null, indexed, foreign key  |
 | `stock_name`  | string  | not null, unique |
 | `ticker_name`  | string  | not null, unique |
-| `author_id`  | integer  | not null, indexed, foreign_key  |
 
 * index on `follower_id`
 * `follower_id` references `user`
