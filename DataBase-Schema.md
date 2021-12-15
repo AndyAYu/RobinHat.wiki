@@ -10,3 +10,13 @@
 | `password_digest` | string  | not null  |
 | `session_token` | string  | not null, indexed, unique  |
 | `birthday` | date  | not null  |
+
+
+***
+
+
+|   |   |   |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
