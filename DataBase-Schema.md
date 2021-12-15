@@ -1,4 +1,4 @@
-# `Users`
+# `User`
 
 ***
 
@@ -11,6 +11,9 @@
 | `session_token` | string  | not null, indexed, unique  |
 | `birthday` | date  | not null  |
 
+* index on `email, unique: true`
+* index on `name`
+* index on `session_token, unique: true`
 
 # `Stocks`
 
@@ -18,8 +21,18 @@
 
 | column name  | data type  | details  |
 |---|---|---|
-| `stock_id`  | integer  | not null, indexed, foreign_key  |
+| `follower_id`  | integer  | not null, indexed, foreign_key  |
 | `stock_name`  | string  | not null, unique |
 | `ticker_name`  | string  | not null, unique |
 | `author_id`  | integer  | not null, indexed, foreign_key  |
 
+* index on `follower_id`
+* `follower_id` references `user`
+
+# `Watch lists`
+
+| column name  | data type  | details  |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
