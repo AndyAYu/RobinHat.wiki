@@ -11,22 +11,22 @@ Robinhat is a clone of Robinhood - a commission-free investing platform that cat
 * See Error message when entering wrong credentials
 
 ### 3.Stocks and Charts (2 days)
-* Logged in users can view stocks individually or add to their watchlist
-* Logged in users can sort stocks in their watchlist by order ascending/descending by different categories.
-* Stocks can be sorted by date: 1month, 3month, 1 year, 3 years, All time.
+* Render chart data for stock 
+* Have a distinct visual marker to represent opening and closing prices
+* Stocks can be sorted by date: 1month, 3month, 1 year, 3 years, All time
 
 ### 4. Search (2 days)
-* Users can search for stocks
-* Allow option to add stocks to watchlist
-* Allow user to buy stocks 
+* Users can search for stocks by full name or ticker symbol
+* Search function only allowed for logged in users
 
-### 5. Buy page (2 days)
-* Users can buy stocks
-* Users has many options to buy. (Market value, Limit...)
+### 5. Trade page (2 days)
+* Users can buy stocks via Modal window 
+* Users has many options to trade. (Market value, Limit...)
+
 
 ### 6. Watch list (1 days)
 * Users can create many watchlists 
-* Users can have watchlist can hold stocks
+* Users' watchlist can hold stocks
 * Users have the ability to organize stocks inside watchlist 
 
 ### 7. Production README (0.5 days)
