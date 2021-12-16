@@ -27,7 +27,8 @@ Robinhat is a clone of Robinhood - a commission-free investing platform that cat
 ### 6. Watch list (1 days)
 * Users can create many watchlists 
 * Users' watchlist can hold stocks
-* Users have the ability to organize stocks inside watchlist 
+* Users have the ability to organize stocks inside watchlist
+* CRUD operation required (creation, reading, updating, deletion)
 
 ### 7. Production README (0.5 days)
 
