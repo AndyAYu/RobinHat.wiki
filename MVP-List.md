@@ -6,8 +6,9 @@ Robinhat is a clone of Robinhood - a commission-free investing platform that cat
 
 ### 2.Splash/Authentication (2 days)
 * Login page will differ between logged in and logged out users.
+* Logged in Users should not see the Login button
 * Users can demo login with ability to add stocks into watchlist/create portfolios
-* Users can search the different features available to all users and the premium features for paid users.
+* See Error message when entering wrong credentials
 
 ### 3.Stocks and Charts (2 days)
 * Logged in users can view stocks individually or add to their watchlist
