@@ -1,1 +1,9 @@
-This is the backend
+## HTML
+
+***
+
+`Get/` `StaticPagesController#root`
+
+## API Endpoints
+
+***
