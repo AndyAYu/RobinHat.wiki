@@ -1,3 +1,4 @@
+<p>
 {
     users: {
         user_info: {
@@ -76,3 +77,4 @@
         buy: ["Not enough funds"]
     }
 }
+</p>
