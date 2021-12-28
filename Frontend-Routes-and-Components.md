@@ -1,7 +1,7 @@
 ## Organization for Frontend Components:
 * Root
    * App
-      * `NavTopbar`
+      * `NavTopRightbar`
          * `NavLinks`
       * [Main Component]
     
@@ -35,3 +35,37 @@
    * `Our customers`
    * `Press`
    * `Blog`
+
+## If logged in:
+* `/`(exact)
+   * Redirects to `/home`
+* `/home`
+   * SearchBar
+   * Rewards
+      * ShareLink
+      * ShareOnTwitter
+      * CopyLink
+   * Portfolio
+      * `/`
+   * Cash
+      * `CashManagement`
+   * Messages
+      * `Anouncements`
+      * `Purchase`
+      * `Security`
+   * Account
+      * `Profile`
+      * `Rewards`
+      * `Investing`
+      * `Transfers`
+      * `Recurring`
+      * `Statements`
+      * `History`
+      * `Settings`
+      * `Help`
+      * `Logout`
+   * Watchlist
+      * `WatchIndexItem`
+   * Buying Power
+      * `Deposit Funds`
+   * News
