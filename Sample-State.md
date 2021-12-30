@@ -7,14 +7,6 @@
                 name: one,
          }
     },
-    notifications: {
-        alert:{
-            5000:{
-                id:5000,
-                accountInactivity: "your account was inactivated for over 365 days and will be disabled with continuedd inactiviy in 14 days"
-            }
-        }
-    }
     stocks: {
         stock_info: {
             99: {
