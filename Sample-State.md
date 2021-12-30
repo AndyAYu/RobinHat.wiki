@@ -16,7 +16,7 @@
                 exchange: NASDAQ
             }
         },
-        company_info: {
+     company_info: {
             99: {
                 id: 99,
                 about: "Advanced Micro Devices, Inc. engages in the provision of semiconductor businesses...."
@@ -24,9 +24,9 @@
                 employee: 12,600,
                 headQuaters: "Santa Clara, California",
                 founded: 1969.
-            }
+         }
         },
-        statistics: {
+     statistics: {
             99: {
                 id: 99,
                 marketCap:,
@@ -41,10 +41,12 @@
                 fiveTwoWeekLow:,
             }
         }
-    },
+       },
     watchlists: {
         10: {
-            stocks: []
+            id: 10,
+            watcher_id: 2,
+            stock_id: 1 
         }
     }
     ui: {
@@ -54,7 +56,6 @@
     },
     session: {
         currentUserId: 1,
-        currentStocksWatching:[15,20]
     }
     errors: {
         login: ["You have entered invalid credentials"],
