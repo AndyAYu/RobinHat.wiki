@@ -16,25 +16,6 @@
    * `LoginForm`
 *  `/signup`
    *  `SignupForm`
-## Either:
-* `/products`
-   * `stocks&funds`
-   * `options`
-   * `gold`
-   * `cashManagement`
-   * `crypto`
-   * `download`
-* `/learn`
-   * `investingBasics`
-   * `library`
-   * `snacks`
-* `/support`
-* `/whoWeAre`
-   * `About us`
-   * `Our commitments`
-   * `Our customers`
-   * `Press`
-   * `Blog`
 
 ## If logged in:
 * `/`(exact)
