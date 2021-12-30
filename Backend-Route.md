@@ -9,11 +9,9 @@
 ***
 
 ### `users`
-* `GET /api/stocks/:stock_id/users` returns list of users that are watching a particular stock
 * `GET /api/users/:id` - returns details of a single user, their stocks, and watchlists.
 * `POST /api/users` - sign up a new user, returns current user information(the new user)
 * `PATCH /api/users/:id` - edit a user (only when id is current user)
-* `GET /api/users/search` - custom route, used with a query string, returns users matching a search for the search suggestions and people tab of the search results
 
 
 ### `stocks`
