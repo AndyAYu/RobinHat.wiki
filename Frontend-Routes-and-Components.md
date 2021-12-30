@@ -27,16 +27,10 @@
       * ShareOnTwitter
       * CopyLink
    * Portfolio
-      * `/`
    * Cash
       * `CashManagement`
-   * Messages
-      * `Anouncements`
-      * `Purchase`
-      * `Security`
    * Account
       * `Profile`
-      * `Rewards`
       * `Investing`
       * `Transfers`
       * `Recurring`
@@ -49,4 +43,3 @@
       * `WatchIndexItem`
    * Buying Power
       * `Deposit Funds`
-   * News
