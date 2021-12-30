@@ -1,19 +1,11 @@
 
  ### {
     users: {
-        user_info: {
-            1:{
+         1:{
                 id:1,
                 email: "Iamone@gmail.com",
                 name: one,
-            }
-        },
-        security_settings: {
-            1:{
-                two_factor_authentication: true
-                device_security: pin
-            }
-        }
+         }
     },
     notifications: {
         alert:{
