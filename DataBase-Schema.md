@@ -25,8 +25,11 @@
 | `id`  | integer  | not null, primary key  |
 | `stock_name`  | string  | not null, unique |
 | `stock_ticker` | string | not null, unique |
-| `stock_currentPrice`| string| not null |
+| `stock_currentPrice`| string | not null |
+| `stock_companyInfo` | string | not null | 
 | `ticker_name`  | string  | not null, unique |
+
+* index on `id, unique: true`
 
 # `watchlists`
 
