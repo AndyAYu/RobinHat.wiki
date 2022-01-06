@@ -24,10 +24,9 @@
 |---|---|---|
 | `id`  | integer  | not null, primary key  |
 | `stock_name`  | string  | not null, unique |
+| `stock_ticker` | string | not null, unique |
+| `stock_currentPrice`| string| not null |
 | `ticker_name`  | string  | not null, unique |
-
-* index on `follower_id`
-* `follower_id` references `user`
 
 # `watchlists`
 
